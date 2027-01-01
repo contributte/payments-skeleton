@@ -7,4 +7,5 @@ application:
         *: App\*Module\Presenters\*Presenter
 
 services:
+    - App\Presenters\HomepagePresenter
     router: App\Router\RouterFactory::createRouter
